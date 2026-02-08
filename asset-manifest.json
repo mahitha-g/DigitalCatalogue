@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DigitalCatalogue/static/css/main.920b99e1.css",
+    "main.js": "/DigitalCatalogue/static/js/main.32fb75f1.js",
+    "static/js/453.6e0d3cd6.chunk.js": "/DigitalCatalogue/static/js/453.6e0d3cd6.chunk.js",
+    "index.html": "/DigitalCatalogue/index.html",
+    "main.920b99e1.css.map": "/DigitalCatalogue/static/css/main.920b99e1.css.map",
+    "main.32fb75f1.js.map": "/DigitalCatalogue/static/js/main.32fb75f1.js.map",
+    "453.6e0d3cd6.chunk.js.map": "/DigitalCatalogue/static/js/453.6e0d3cd6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.920b99e1.css",
+    "static/js/main.32fb75f1.js"
+  ]
+}
