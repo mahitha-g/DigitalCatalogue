@@ -1,0 +1,63 @@
+/* ===== NAVBAR ===== */
+.custom-navbar {
+  background-color:#0d2436 ;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 12px 0;
+  z-index: 1000;
+}
+
+/* Brand */
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2e7d32 !important;
+}
+
+/* Links */
+.navbar-nav .nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333 !important;
+  margin-left: 18px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #2e7d32;
+  bottom: -4px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #2e7d32 !important;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #2e7d32 !important;
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .navbar-nav {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 8px 0;
+  }
+}

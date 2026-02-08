@@ -1,0 +1,74 @@
+/* ===== SERVICES SECTION ===== */
+.services {
+  padding: 80px 20px;
+  background-color: #f6fbf8;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 2.3rem;
+  color: #2e7d32;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.services-subtitle {
+  font-size: 1rem;
+  color: #555;
+  max-width: 650px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+/* ===== SERVICES GRID ===== */
+.services-grid {
+  display: grid;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Mobile & Tablet */
+@media (max-width: 991px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== SERVICE CARD ===== */
+.service-card {
+  background-color: #ffffff;
+  padding: 30px 22px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  color: #2e7d32;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.services-img{
+    height:190px;
+}

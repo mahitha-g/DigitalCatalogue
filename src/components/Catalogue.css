@@ -1,0 +1,5 @@
+.grid {
+  display: grid;
+  gap: 25px;
+  padding: 10px;
+}

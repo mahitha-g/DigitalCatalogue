@@ -1,0 +1,48 @@
+[debug] [2026-02-08T10:44:29.839Z] ----------------------------------------------------------------------
+[debug] [2026-02-08T10:44:29.841Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Mahit\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-02-08T10:44:29.841Z] CLI Version:   15.5.1
+[debug] [2026-02-08T10:44:29.842Z] Platform:      win32
+[debug] [2026-02-08T10:44:29.842Z] Node Version:  v22.15.1
+[debug] [2026-02-08T10:44:29.842Z] Time:          Sun Feb 08 2026 16:14:29 GMT+0530 (India Standard Time)
+[debug] [2026-02-08T10:44:29.842Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\ReactProjects\catalogue\digweb
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-02-08T10:44:51.295Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T10:44:51.295Z] > authorizing via signed-in user (mahithag2004@gmail.com)
+[debug] [2026-02-08T10:44:51.297Z] Checked if tokens are valid: true, expires at: 1770550850429
+[debug] [2026-02-08T10:44:51.297Z] Checked if tokens are valid: true, expires at: 1770550850429
+[debug] [2026-02-08T10:44:51.298Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/availableProjects pageSize=100
+[debug] [2026-02-08T10:44:52.209Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/availableProjects 200
+[debug] [2026-02-08T10:44:52.210Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/availableProjects [omitted]
+[debug] [2026-02-08T10:45:00.875Z] Checked if tokens are valid: true, expires at: 1770550850429
+[debug] [2026-02-08T10:45:00.876Z] Checked if tokens are valid: true, expires at: 1770550850429
+[debug] [2026-02-08T10:45:00.876Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0711953502:addFirebase [none]
+[debug] [2026-02-08T10:45:01.391Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0711953502:addFirebase 403
+[debug] [2026-02-08T10:45:01.391Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0711953502:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-02-08T10:45:01.391Z] Request to https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0711953502:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2026-02-08T10:45:01.616Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0711953502:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\Mahit\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Mahit\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:330:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.

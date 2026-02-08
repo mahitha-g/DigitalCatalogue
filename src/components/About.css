@@ -1,0 +1,83 @@
+/* ===== ABOUT SECTION ===== */
+.about {
+  padding: 60px 20px;
+  background-color: #f7f9f8;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2.3rem;
+  color: #2e7d32;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.about-intro {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ===== ABOUT CARDS GRID ===== */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* ===== INDIVIDUAL CARD ===== */
+.about-card {
+  background: #ffffff;
+  padding: 28px 22px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== CARD TITLE ===== */
+.about-card h3 {
+  font-size: 1.3rem;
+  color: #2e7d32;
+  margin-bottom: 12px;
+}
+
+/* ===== CARD CONTENT ===== */
+.about-card p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.65;
+}
+
+.about-card strong {
+  color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .about {
+    padding: 45px 15px;
+  }
+
+  .about h2 {
+    font-size: 1.9rem;
+  }
+
+  .about-intro {
+    font-size: 1rem;
+  }
+
+  .about-card {
+    padding: 22px;
+  }
+}
